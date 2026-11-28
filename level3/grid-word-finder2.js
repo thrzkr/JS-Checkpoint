@@ -14,3 +14,14 @@ function gridWordFinder2(grid, word) {
     }),
   )
 }
+
+// Example grid and searches.
+const grid = [
+  ["c", "a", "t"],
+  ["d", "o", "g"],
+  ["r", "a", "t"],
+];
+
+console.log(gridWordFinder2(grid, "cat")); // [ { x: 0, y: 0, direction: 'horizontal' } ]
+console.log(gridWordFinder2(grid, "dog")); // [ { x: 0, y: 1, direction: 'horizontal' } ]
+console.log(gridWordFinder2(grid, "xyz")); // []

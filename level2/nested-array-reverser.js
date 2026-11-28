@@ -8,3 +8,6 @@ function nestedArrayReverser(words) {
     // Convert the flattened values into a single space-separated string.
     .join(" ");
 }
+
+// Example: reverses the outer array and each inner array, then joins with spaces.
+console.log(nestedArrayReverser([["hello", "world"], ["JavaScript", "is"]])); // is JavaScript world hello
