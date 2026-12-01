@@ -1,16 +1,13 @@
 // Reverse the elements within each consecutive chunk of the input array.
 function reverseChunks(arr, chunkSize) {
   // A non-positive chunk size cannot form valid chunks.
-  if (chunkSize <= 0) {
-    return [];
-  }
+  if (chunkSize <= 0) return []
 
   const result = [];
 
   // Slice each chunk; the final chunk may contain fewer than chunkSize items.
   for (let i = 0; i < arr.length; i += chunkSize) {
-    const chunk = arr.slice(i, i + chunkSize);
-    result.push(...chunk.reverse());
+    result.push(...arr.slice(i, i + chunkSize).reverse());
   }
 
   return result;

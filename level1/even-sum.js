@@ -1,12 +1,10 @@
 // Add every even integer from 2 through the given upper limit.
 function evenSum (nums) {
 	// There are no positive even integers in this range when the limit is below 2.
-	if (nums < 2) {
-		return 0
-	}
+	if (nums < 2) return 0
 	let sum = 0;
 	// Visit each number up to the limit and include only even values.
-	for (let i = 2; i <= nums; i++) {
+	for (let i = 0; i <= nums; i++) {
 		if (i % 2 === 0) {
 			sum += i
 		}

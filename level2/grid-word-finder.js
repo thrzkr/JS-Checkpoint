@@ -1,7 +1,6 @@
 function gridWordsFinder(grid, words) {
-	if (!grid.length) {
-		return []
-	}  
+	if (!grid.length) return []
+	
 	let rows = grid.map((row) => row.join(""))
 	let cols = grid[0].map((_, c) => grid.map((row) => row[c]).join(""))
 	let lines = rows.concat(cols)
